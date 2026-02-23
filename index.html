@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nord Roast — Pure Coffee. Simple Moments.</title>
+    <meta name="description" content="Nord Roast is a Scandinavian-inspired café serving pure, ethically sourced coffee in a calm, minimal space.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ═══════════════ NAVIGATION ═══════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Nord<span>Roast</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#philosophy">Philosophy</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80" alt="Bright Scandinavian café interior" class="hero-img">
+        <div class="hero-content reveal">
+            <p class="hero-sub">Scandinavian Coffee Culture</p>
+            <h1 class="hero-title">Pure Coffee.<br>Simple Moments.</h1>
+            <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+        </div>
+    </header>
+
+    <!-- ═══════════════ PHILOSOPHY ═══════════════ -->
+    <section class="section philosophy" id="philosophy">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Our Story</p>
+                <h2 class="section-title">Our Philosophy</h2>
+            </div>
+            <div class="philosophy-grid">
+                <div class="philosophy-text reveal">
+                    <p class="philosophy-lead">We believe that great coffee doesn't need to shout. It speaks quietly, through the quality of each bean, the precision of every pour, and the calm space we create for you to enjoy it.</p>
+                    <p>At Nord Roast, simplicity isn't a limitation — it's our intention. We source single-origin beans from ethical farms, roast them in small batches, and serve them in an environment designed to slow you down. No noise. No rush. Just the honest warmth of a perfectly brewed cup.</p>
+                </div>
+                <div class="philosophy-values reveal">
+                    <div class="value-card">
+                        <span class="value-icon">◯</span>
+                        <h3>Simplicity</h3>
+                        <p>Stripped-back beauty in every detail, from our space to our cup.</p>
+                    </div>
+                    <div class="value-card">
+                        <span class="value-icon">△</span>
+                        <h3>Sustainability</h3>
+                        <p>Ethically sourced beans, compostable packaging, zero-waste philosophy.</p>
+                    </div>
+                    <div class="value-card">
+                        <span class="value-icon">□</span>
+                        <h3>Craft</h3>
+                        <p>Small-batch roasting, hand-poured precision, flavor-first approach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ MENU ═══════════════ -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">What We Serve</p>
+                <h2 class="section-title">Our Menu</h2>
+            </div>
+
+            <div class="menu-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="bakery">Bakery</button>
+                <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Coffee -->
+                <div class="menu-card reveal" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=480&q=80" alt="Flat White" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Flat White</h3>
+                            <span class="menu-price">$4.50</span>
+                        </div>
+                        <p>Velvety micro-foam over a double ristretto, our signature pour.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=480&q=80" alt="Pour Over" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Pour Over</h3>
+                            <span class="menu-price">$5.00</span>
+                        </div>
+                        <p>Hand-poured single origin, rotated weekly. Clean and bright.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=480&q=80" alt="Cold Brew" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Cold Brew</h3>
+                            <span class="menu-price">$5.50</span>
+                        </div>
+                        <p>Steeped for 18 hours. Smooth, chocolatey, refreshingly pure.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=480&q=80" alt="Espresso" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Espresso</h3>
+                            <span class="menu-price">$3.50</span>
+                        </div>
+                        <p>Bold, concentrated, honest. The foundation of everything we do.</p>
+                    </div>
+                </div>
+
+                <!-- Bakery -->
+                <div class="menu-card reveal" data-category="bakery">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=480&q=80" alt="Cardamom Bun" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Cardamom Bun</h3>
+                            <span class="menu-price">$4.00</span>
+                        </div>
+                        <p>A Nordic classic — buttery, fragrant, baked fresh every morning.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="bakery">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=480&q=80" alt="Sourdough Toast" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Sourdough Toast</h3>
+                            <span class="menu-price">$6.00</span>
+                        </div>
+                        <p>Toasted house-baked sourdough with butter & seasonal jam.</p>
+                    </div>
+                </div>
+
+                <!-- Seasonal -->
+                <div class="menu-card reveal" data-category="seasonal">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=480&q=80" alt="Oat Milk Latte" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Oat Milk Latte</h3>
+                            <span class="menu-price">$5.50</span>
+                        </div>
+                        <p>Creamy Nordic oat milk with a hint of vanilla. Plant-based bliss.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="seasonal">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=480&q=80" alt="Spiced Chai" loading="lazy">
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Spiced Chai</h3>
+                            <span class="menu-price">$5.00</span>
+                        </div>
+                        <p>House-blended chai with cinnamon, clove & star anise warmth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FEATURED COFFEE ═══════════════ -->
+    <section class="section featured" id="featured">
+        <div class="container">
+            <div class="featured-wrapper reveal">
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Ethiopian Yirgacheffe Coffee" loading="lazy">
+                </div>
+                <div class="featured-content">
+                    <p class="section-tag">Coffee of the Month</p>
+                    <h2 class="section-title">Ethiopian Yirgacheffe</h2>
+                    <div class="featured-meta">
+                        <span class="featured-badge">February 2026</span>
+                        <span class="featured-badge">Single Origin</span>
+                        <span class="featured-badge">Light Roast</span>
+                    </div>
+                    <p class="featured-desc">Bright floral notes with hints of bergamot and blueberry. Grown at 2,000m elevation in the Gedeo zone, this naturally processed lot captures everything we love about Ethiopian coffee — delicate, complex, and endlessly surprising.</p>
+                    <div class="featured-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Origin</span>
+                            <span class="detail-value">Gedeo, Ethiopia</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Process</span>
+                            <span class="detail-value">Natural</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Tasting Notes</span>
+                            <span class="detail-value">Bergamot, Blueberry, Jasmine</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Try It Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Kind Words</p>
+                <h2 class="section-title">What Our Guests Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Walking into Nord Roast feels like a deep breath. The flat white is the best I've had outside of Melbourne, and the space is just… peaceful."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">E</div>
+                        <div>
+                            <p class="author-name">Emma Lindqvist</p>
+                            <p class="author-title">Architect</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"I come here every morning before work. The pour-over ritual, the quiet music, the light — it's become my favourite part of the day."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <p class="author-name">Marcus Holm</p>
+                            <p class="author-title">Product Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Finally a café that lets the coffee speak for itself. No gimmicks, no over-sweetened syrups — just real, beautiful coffee. And those cardamom buns!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div>
+                            <p class="author-name">Sofia Andersen</p>
+                            <p class="author-title">Writer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Find Us</p>
+                <h2 class="section-title">Contact & Location</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="contact-card">
+                        <h3>Visit Us</h3>
+                        <p>12 Birch Lane, Nørrebro<br>Copenhagen, Denmark 2200</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Opening Hours</h3>
+                        <p>Monday — Friday: 7:00 — 18:00<br>Saturday — Sunday: 8:00 — 17:00</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Get in Touch</h3>
+                        <p>hello@nordroast.com<br>+45 32 12 34 56</p>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                        <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                        <a href="#" class="social-link" aria-label="Pinterest">Pinterest</a>
+                    </div>
+                </div>
+                <div class="contact-map reveal">
+                    <div class="map-placeholder">
+                        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80" alt="Nord Roast exterior" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <a href="#" class="footer-logo">Nord<span>Roast</span></a>
+                <p class="footer-copy">&copy; 2026 Nord Roast. All rights reserved.</p>
+                <p class="footer-tagline">Brewed with intention in Copenhagen.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
